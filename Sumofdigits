@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sum of Digits</title>
+</head>
+<body>
+
+<h2>Sum of Digits Calculator</h2>
+
+Enter a number:
+<input type="number" id="num">
+<button onclick="sumDigits()">Calculate</button>
+
+<p id="result"></p>
+
+<script>
+function sumDigits() {
+    let num = document.getElementById("num").value;
+    let sum = 0;
+
+    for (let i = 0; i < num.length; i++) {
+        sum += parseInt(num[i]);
+    }
+
+    document.getElementById("result").innerHTML = "Sum of digits = " + sum;
+}
+</script>
+
+</body>
+</html>
